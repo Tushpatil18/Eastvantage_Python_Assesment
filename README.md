@@ -10,7 +10,7 @@ A minimal, robust API for managing an address book, built with FastAPI, SQLite, 
 - **Testing:** Contains a full `pytest` suite ensuring everything works natively using an isolated in-memory testing database.
 - **API Documentation:** Auto-generated Swagger UI provided natively by FastAPI.
 
-## Code Architecture (For Interview Discussion)
+## Code Architecture 
 - **`app/main.py`**: The FastAPI application and route endpoints.
 - **`app/models.py`**: SQLAlchemy Object-Relational Mapping (ORM) for the `addresses` table.
 - **`app/schemas.py`**: Pydantic models acting as Data Transfer Objects (DTOs) for strict request/response validation before data hits the DB.
